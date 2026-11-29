@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+.message-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(51 65 85) transparent;
+}
+
+.message-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.message-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.message-scrollbar::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+  background: rgb(51 65 85);
+}
+
+.message-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgb(71 85 105);
+}
