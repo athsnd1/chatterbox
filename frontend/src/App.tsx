@@ -28,7 +28,7 @@ export default function App() {
   });
 
   useEffect(() => {
-    const socket = new WebSocket("ws://localhost:3000");
+    const socket = new WebSocket(import.meta.env.VITE_WS_URL);
     socketRef.current = socket;
 
     socket.onmessage = (event) => {
