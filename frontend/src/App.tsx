@@ -6,6 +6,7 @@ import Loading from "./components/Loading";
 import MessageBoard from "./components/MessageBoard";
 import MessageInput from "./components/MessageInput";
 import NameInput from "./components/NameInput";
+import Footer from "./components/Footer";
 import { getMessages } from "./services/getMessages";
 import type { Message } from "./types/message.type";
 
@@ -113,6 +114,7 @@ export default function App() {
             onSend={sendMessage}
           />
         </div>
+        <Footer />
       </div>
     </main>
   );
