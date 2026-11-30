@@ -1,14 +1,14 @@
+import "dotenv/config";
 import WebSocket from "ws";
 import * as readline from "node:readline/promises";
 import { stdin as input, stdout as output } from "node:process";
-import { Message } from './src/types/message.type';
 
 
 const rl = readline.createInterface({ input, output });
 
 const name = await rl.question("What is your name? ");
 
-const socket = new WebSocket("ws://localhost:3000");
+const socket = new WebSocket(process.env.WS_URL!);
 
 socket.on("open", async () => {
     console.log(`Socket ${name} successfully connected!`);

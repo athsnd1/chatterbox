@@ -1,6 +1,5 @@
 import { WebSocketServer, WebSocket } from "ws";
 import type { Server } from "http";
-import { Message } from "../types/message.type.js";
 import { createMessage } from "../services/messages.service.js";
 
 export function initializeWebSocketServer(server: Server) {
