@@ -14,7 +14,7 @@ export default function NameInput({ name, onNameChange, onSave }: NameInputProps
   };
 
   return (
-    <form onSubmit={handleSubmit} className="mb-6 flex gap-2">
+    <form onSubmit={handleSubmit} className="mb-6 flex gap-2 flex-wrap justify-left">
       <label className="flex-1">
         <span className="sr-only">Your name</span>
         <div className="flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-900 px-3">
