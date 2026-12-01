@@ -12,7 +12,7 @@ export default defineConfig({
       strategies: 'generateSW',
       injectRegister: 'auto',
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.ico', 'apple-touch-icon.png'],
+      includeAssets: ['favicon.ico', 'apple-touch-icon-180x180.png'],
       manifest: {
         name: 'Chatterbox',
         short_name: 'Chatterbox',
@@ -35,12 +35,6 @@ export default defineConfig({
             sizes: '512x512',
             type: 'image/png',
             purpose: 'any',
-          },
-          {
-            src: '/maskable-icon-192x192.png',
-            sizes: '192x192',
-            type: 'image/png',
-            purpose: 'maskable',
           },
           {
             src: '/maskable-icon-512x512.png',
